@@ -1,0 +1,36 @@
+# Foreword
+Welcome to the gof-design-patterns wiki-book! This wiki was actively built and maintained 2020-? by [@mgcation](https://github.com/mgcation), [@digression99](https://github.com/digression99), [@0pg](https://github.com/0pg) and [@jeuxdeau](https://github.com/jeuxdeau). This wiki will always be available to everyone to learn more about design patterns. Please let us know if you find it helpful!
+
+# Contents
+## 1. 생성 패턴
+* 추상 팩토리 (Abstract Factory)
+* 빌더 (Builder)
+* 팩토리 메서드 (Factory Method)
+* 원형 (Prototype)
+* 단일체 (Singleton)
+
+## 2. 구조 패턴
+* 적응자 (Adapter)
+* 가교 (Bridge)
+* 장식자 (Decorator)
+* 퍼사드 (Facade)
+* 플라이급 (Flyweight)
+* 프록시 (Proxy)
+
+## 행동 패턴
+* 책임 연쇄 (Chain of Responsibility)
+* 명령 (Command)
+* 해석자 (Interpreter)
+* 반복자 (Iterator)
+* 중개자 (Mediator)
+* 메멘토 (Memento)
+* 감시자 (Observer)
+* 상태 (State)
+* 전략 (Strategy)
+* 템플릿 메서드 (Template Method)
+* 방문자 (Visitor)
+
+# References
+[The Catalog of Design Patterns](https://refactoring.guru/design-patterns/catalog)  
+[DESIGN PATTERNS in different programming languages](https://refactoring.guru/design-patterns/examples)  
+[System Programming](https://github.com/angrave/SystemProgramming)
