@@ -3,7 +3,7 @@ Welcome to the gof-design-patterns wiki-book! This wiki was actively built and m
 
 # Contents
 ## 1. 생성 패턴
-* 추상 팩토리 (Abstract Factory)
+* [추상 팩토리 (Abstract Factory)](https://github.com/jeuxdeau/gof-design-patterns/wiki/1.Creational.Abstract.Factory)
 * 빌더 (Builder)
 * 팩토리 메서드 (Factory Method)
 * 원형 (Prototype)
