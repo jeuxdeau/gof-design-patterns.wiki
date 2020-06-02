@@ -4,6 +4,7 @@
 
 - [TypeScript example](https://github.com/digression99/gof-design-pattern/blob/master/builder/builder-example-2.ts) from [refactoring.guru](https://refactoring.guru/design-patterns/builder/typescript/example)
 - [TypeScript example 2](https://github.com/digression99/gof-design-pattern/blob/master/builder/builder-example-1.ts)
+- [Functional Builder](https://github.com/digression99/gof-design-pattern/blob/master/builder/builder-example-3.ts)
 
 ## What is it
 
