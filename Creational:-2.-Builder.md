@@ -90,10 +90,12 @@
 **cons**
 
 - 여러개의 새로운 클래스를 만듦으로 코드 전체의 복잡성 증가.
+- builder class가 mutable함.
+- dependency injection이 잘 지원되지 않음.
 
 ## Things to note
 
-- method chaining 기법으로 빌더 코드를 작성할 수 있음.
+- method chaining 기법으로 빌더 코드를 작성할 수 있음. - person example
 
 ```js
 const personBuilder = new PersonBuilder();
