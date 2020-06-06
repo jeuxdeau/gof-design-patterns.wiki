@@ -1,11 +1,11 @@
 # Foreword
-Welcome to the gof-design-patterns wiki-book! This wiki was actively built and maintained 2020-? by [@mgcation](https://github.com/mgcation), [@digression99](https://github.com/digression99), [@0pg](https://github.com/0pg) and [@jeuxdeau](https://github.com/jeuxdeau). This wiki will always be available to everyone to learn more about design patterns. Please let us know if you find it helpful!
+Welcome to the gof-design-patterns wiki-book! This wiki was actively built and maintained by [@mgcation](https://github.com/mgcation), [@digression99](https://github.com/digression99), [@0pg](https://github.com/0pg) and [@jeuxdeau](https://github.com/jeuxdeau). This wiki will always be available to everyone to learn more about design patterns. Please let us know if you find it helpful!
 
 # Contents
 ## 1. 생성 패턴
-* [추상 팩토리 (Abstract Factory)](https://github.com/jeuxdeau/gof-design-patterns/wiki/1.Creational.Abstract.Factory)
-* [빌더 (Builder)](https://github.com/jeuxdeau/gof-design-patterns/wiki/2.Creational.Builder)
-* 팩토리 메서드 (Factory Method)
+* [추상 팩토리 (Abstract Factory)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Creational:-1.-Abstract-Factory)
+* [빌더 (Builder)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Creational:-2.-Builder)
+* [팩토리 메서드 (Factory Method)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Creational:-3.-Factory-Method)
 * 원형 (Prototype)
 * 단일체 (Singleton)
 
