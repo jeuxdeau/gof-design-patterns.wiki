@@ -59,10 +59,10 @@
 ```cpp
 class Creator {
   public:
-    virtual Product * Create(ProductId);
+    virtual Product* Create(ProductId);
 };
 
-Product * Creator::Create(ProductId id) {
+Product* Creator::Create(ProductId id) {
   if (id == MINE) return new MyProduct;
   if (id == YOURS) return new YourProduct;
   // repeat for remaining products...
@@ -70,7 +70,7 @@ Product * Creator::Create(ProductId id) {
   return 0;
 }
 
-Product * MyCreator::Create(ProductId id) {
+Product* MyCreator::Create(ProductId id) {
   if (id == YOURS) return new MyProduct;
   if (id == MINE) return new YourProduct;
   // N.B.: switched YOURS and MINE
@@ -128,7 +128,7 @@ class MyProduct: public Product {
   // ...
 };
 
-StandardCreator<T> myCreator;
+StandardCreator<MyProduct> myCreator;
 ```
 
 팩토리 메서드를 쓴다는 사실을 명확하게 하는 이름을 짓자.
