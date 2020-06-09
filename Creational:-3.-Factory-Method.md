@@ -16,12 +16,15 @@
 
 `Application`의 서브클래스는 (`MyApplication`) `CreateDocument()` 연산을 재정의하여 적합한 `Document` 서브클래스를 반환하도록 한다. 여기서 `CreateDocument()` 연산을 팩토리 메서드라고 한다.
 
+## 예제 코드
+- [refactoring.guru의 C++ 코드 수정본](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Factory%20Method/document_application.cc)
+- [GOF의 CreateMaze()](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Factory%20Method/maze.cc)
+
 ## 활용
 다음과 같은 상황에 사용한다.
 
 1. 어떤 클래스가 자신이 생성해야 하는 객체의 클래스를 예측할 수 없을 때
 2. 객체를 생성하는 책임을 서브클래스에게 넘기고 싶을 때
-3. (?) 객체를 생성하는 책임을 여러 서브클래스 중 하나에게 넘기고, 그것이 어떤 서브클래스인지는 최대한 드러내지 않고 싶을 때
 
 ## 구조
 ![structure](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Factory%20Method/structure.jpeg?raw=true)
@@ -129,10 +132,6 @@ StandardCreator<T> myCreator;
 ```
 
 팩토리 메서드를 쓴다는 사실을 명확하게 하는 이름을 짓자.
-
-## 예제 코드
-- [refactoring.guru의 C++ 코드 수정본](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Factory%20Method/document_application.cc)
-- [GOF의 CreateMaze()](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Factory%20Method/maze.cc)
 
 ## 관련 패턴
 1. [추상 팩토리 패턴](https://github.com/digression99/gof-design-pattern/blob/master/abstract-factory/abstract-factory.ts#L13)
