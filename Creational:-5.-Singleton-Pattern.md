@@ -47,6 +47,21 @@
 #### 예시 코드
 
 ```cpp
+// 정적객체
+static Bank* instance = new Bank();
+
+class SomeObject() {
+public:
+    void something(){};
+}
+
+void main() {
+    instance->something();
+    ...
+    new Bank(); // 문제점
+}
+
+// 싱글톤
 class Singleton
 {
 private:
@@ -121,7 +136,9 @@ public:
 
 ### 특, 장단점들에 대해..
 
-#### vs 정적 객체
+#### 전역 정적 객체와의 비교
+
+> 싱글턴은 정적 객체를 전역에 적지 않고 클래스 안에 래핑한 구조
 
 전역에서 쉽게 접근할 수 있는 정적 객체보다 좋은 점은.
 
