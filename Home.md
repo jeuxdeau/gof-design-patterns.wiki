@@ -7,7 +7,7 @@ Welcome to the gof-design-patterns wiki-book! This wiki was actively built and m
 * [빌더 (Builder)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Creational:-2.-Builder)
 * [팩토리 메서드 (Factory Method)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Creational:-3.-Factory-Method)
 * [원형 (Prototype)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Creational:-4.-Prototype-Pattern)
-* 단일체 (Singleton)
+* [단일체 (Singleton)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Creational:-5.-Singleton-Pattern)
 
 ## 2. 구조 패턴
 * 적응자 (Adapter)
