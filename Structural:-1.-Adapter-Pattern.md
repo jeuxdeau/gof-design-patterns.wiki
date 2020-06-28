@@ -118,3 +118,58 @@
             - 서로 다른 두 인터페이스간 데이터 변환을 맡을 듯.
 
 ## 구현
+
+### 1. 클래스 적응자를 구현
+
+- `Adapter` 클래스는 `Target` 클래스에서 pubic으로 상속받고 `Adaptee` 는 private 으로 상속받아야 함.
+- `Target` 에 정의된 인터페이스는 `Adapter` 에서도 public 으로 공개되지만, `Adaptee` 는 내부구현에 필요한 것이므로 사용자에게 알려질 필요가 없음.
+- `Adapter`는 `Target`의 서브클래스이긴 하지만 `Adaptee` 의 서브클래스는 아니게 됨.
+
+### 2. 대체 가능 적응자
+
+- `Adaptee` 에 정의된 인터페이스들 중 적응이 필요한 연산의 최소 집합을 만든다.
+- `TreeDisplay`를 위한 최소 인터페이스가 정의된 `Adapter`는 최소 두 개의 연산을 가질 것.
+    - 계층 구조를 어떻게 그래픽적으로 노드화하여 보여줄 것인가 정의하는 연산(CreateGraphicNode), 자식 노드들을 어떻게 검색할 것인가 정의하는 연산(GetChildren).
+- 세가지 구현 방법이 있음.
+
+**(a) 추상 연산 사용**
+
+- 범위가 제한된 `Adaptee` 인터페이스를 추상 연산으로 `TreeDisplay` 클래스에 정의.
+    - `TreeDisplay` 의 모든 인터페이스를 추상 연산으로 정의해야 하지 않을까 싶다.
+- 이 클래스를 상속받는 서브클래스를 정의하여 이 추상 연산에 대한 구현을 제공함.
+    - `DirectoryTreeDisplay` 서브클래스에서 연산을 구현.
+- `BuildTree()` 를 수행하면 `FileSystemEntity`로 접근하여 자식 노드를 얻어 그래픽 노드 처리를 하게 됨.
+- 다른 서브클래스를 가지면 다른 개조 결과를 얻게됨.
+
+![img](https://i.imgur.com/ukyzE8W.png)
+
+**(b) 위임 객체를 사용**
+
+- `TreeDisplay` 클래스가 자신에게 요청된 메시지를 다른 위임 객체에게 전달.
+- 다른 위임 객체를 사용함으로써 다른 적응 전략을 구사함.
+- `DirectoryBrowser` 클래스는 트리 구조를 계층적 디렉토리 구조로 개조하는 위임자 역할을 수행함.
+- 위임 처리하려면 위임자를 맡은 명시적인 인터페이스 정의가 필요함.
+- `TreeDisplay` 클래스가 요구하는 최소 인터페이스를 `TreeAccessorDelegate` 클래스에 넣음으로써 정의함.
+- `TreeAccessorDelete` 에서는 위임받을 연산만 정의해야 함. 이 클래스는 추상 클래스.
+- `TreeAccessorDelegate`를 상속하여 실제로 위임할 대상(DirectoryBrowser)에 이 인터페이스를 섞음.
+- 이 방법이 `TreeDisplay` 클래스의 새로운 서브클래스를 정의하고 각 연산을 복합하는 것보다 쉽다.
+    - `TreeDisplay` 를 `delegate`를 사용하도록 리팩토링할 수 있을 때 가능한 방법인 듯 하다.
+    - 또한 `TreeAccessorDelegate` 를 명시적으로 상속받아 정의할 수 있을 때 가능.
+
+![img](https://i.imgur.com/1yeCGDP.png)
+
+**(c) 매개변수화된 적응자를 사용**
+
+- 적응자의 매개변수화를 통해 대체 가능한 적응자를 만들 수 있음.
+- 매개변수가 될 수 있는 블록 요소들은 서브클래싱 없이 개조를 지원함.
+- 블록은 요청을 개조하고 적응자는 각 요청별로 하나의 블록을 저장함.
+- `TreeDisplay` 클래스가 노드를 `GraphicNode` 로 바꾸는 블록과 노드의 자식들에 접근하려는 또 다른 블록을 저장한다.
+
+```
+directoryDisplay :=
+	(TreeDisplay on: treeRoot)
+		getChildrenBlock:
+			[:node | node getSubdirectories]
+		createGraphicNodeBlock:
+			[:node | node createGraphicNode]
+```
