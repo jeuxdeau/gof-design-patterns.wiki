@@ -22,7 +22,7 @@
         - 적응자 패턴의 객체 버전.
 - `TextShape` 를 적응자(adapter) 라고 한다.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/26b90031-3045-4d32-881d-a2ebace9a2f4/Screen_Shot_2020-06-28_at_10.28.35_AM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/26b90031-3045-4d32-881d-a2ebace9a2f4/Screen_Shot_2020-06-28_at_10.28.35_AM.png)
+![imgur image](https://i.imgur.com/blJtv9W.png)
 
 - 그림에서, `TextShape` 는 `Shape` 클래스를 상속받고 `TextView` 클래스의 인스턴스를 포함한다.
 - `BoundingBox` 는 실제 구현을 제공할 `TextView` 클래스에 정의된 `GetExtent()` 를 호출하도록 구현.
@@ -43,9 +43,6 @@
 
 - 클래스 적응자는 다중 상속을 활용, 한 인터페이스를 다른 인터페이스로 적응시킴.
 
-[Imgur](https://i.imgur.com/blJtv9W.png)
-
-![imgur image](https://i.imgur.com/blJtv9W.png)
 
 ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f4dcff07-7c60-457d-91e5-316d624da7ed/Screen_Shot_2020-06-28_at_10.53.36_AM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f4dcff07-7c60-457d-91e5-316d624da7ed/Screen_Shot_2020-06-28_at_10.53.36_AM.png)
 
