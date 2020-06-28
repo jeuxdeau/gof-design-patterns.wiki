@@ -43,12 +43,11 @@
 
 - 클래스 적응자는 다중 상속을 활용, 한 인터페이스를 다른 인터페이스로 적응시킴.
 
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f4dcff07-7c60-457d-91e5-316d624da7ed/Screen_Shot_2020-06-28_at_10.53.36_AM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f4dcff07-7c60-457d-91e5-316d624da7ed/Screen_Shot_2020-06-28_at_10.53.36_AM.png)
+![img](https://i.imgur.com/ccneftr.png)
 
 - 객체 적응자는 객체 합성을 써서 이루어짐.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/719c0e0e-d8d1-4a48-9c2b-2ec3862014ad/Screen_Shot_2020-06-28_at_10.53.40_AM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/719c0e0e-d8d1-4a48-9c2b-2ec3862014ad/Screen_Shot_2020-06-28_at_10.53.40_AM.png)
+![img](https://i.imgur.com/J0aATNb.png)
 
 ## 참여자
 
