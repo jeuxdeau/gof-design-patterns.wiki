@@ -43,6 +43,8 @@
 
 - 클래스 적응자는 다중 상속을 활용, 한 인터페이스를 다른 인터페이스로 적응시킴.
 
+[Imgur](https://i.imgur.com/blJtv9W.png)
+
 ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f4dcff07-7c60-457d-91e5-316d624da7ed/Screen_Shot_2020-06-28_at_10.53.36_AM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f4dcff07-7c60-457d-91e5-316d624da7ed/Screen_Shot_2020-06-28_at_10.53.36_AM.png)
 
 - 객체 적응자는 객체 합성을 써서 이루어짐.
