@@ -10,7 +10,7 @@ Welcome to the gof-design-patterns wiki-book! This wiki was actively built and m
 * [단일체 (Singleton)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Creational:-5.-Singleton-Pattern)
 
 ## 2. 구조 패턴
-* 적응자 (Adapter)
+* [적응자 (Adapter)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Structural:-1.-Adapter-Pattern)
 * 가교 (Bridge)
 * 장식자 (Decorator)
 * 퍼사드 (Facade)
