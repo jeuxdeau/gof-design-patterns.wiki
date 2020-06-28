@@ -24,6 +24,8 @@
 
 ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/26b90031-3045-4d32-881d-a2ebace9a2f4/Screen_Shot_2020-06-28_at_10.28.35_AM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/26b90031-3045-4d32-881d-a2ebace9a2f4/Screen_Shot_2020-06-28_at_10.28.35_AM.png)
 
+![adapter pattern 1](https://imgur.com/jXDKKIL)
+
 - 그림에서, `TextShape` 는 `Shape` 클래스를 상속받고 `TextView` 클래스의 인스턴스를 포함한다.
 - `BoundingBox` 는 실제 구현을 제공할 `TextView` 클래스에 정의된 `GetExtent()` 를 호출하도록 구현.
 - `TextShape` 는 `TextView` 에 정의된 인터페이스를 바꾸어 `Shape` 에 정의된 인터페이스와 부합하게 처리하여, `TextView`를 `TextShape` 적응자를 통해 **재사용**할 수 있게 됨.
