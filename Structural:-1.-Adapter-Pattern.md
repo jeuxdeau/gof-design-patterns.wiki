@@ -20,5 +20,4 @@
     2. `TextView` 인스턴스를 `TextShape` 에 포함, `TextView` 인터페이스를 사용해 `TextShape` 를 구현.
 
 
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/26b90031-3045-4d32-881d-a2ebace9a2f4/Screen_Shot_2020-06-28_at_10.28.35_AM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/26b90031-3045-4d32-881d-a2ebace9a2f4/Screen_Shot_2020-06-28_at_10.28.35_AM.png)
+![image1](https://ibb.co/9qN3C9K)
