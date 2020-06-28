@@ -45,6 +45,8 @@
 
 [Imgur](https://i.imgur.com/blJtv9W.png)
 
+![imgur image](https://i.imgur.com/blJtv9W.png)
+
 ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f4dcff07-7c60-457d-91e5-316d624da7ed/Screen_Shot_2020-06-28_at_10.53.36_AM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f4dcff07-7c60-457d-91e5-316d624da7ed/Screen_Shot_2020-06-28_at_10.53.36_AM.png)
 
 - 객체 적응자는 객체 합성을 써서 이루어짐.
