@@ -1,11 +1,20 @@
-## 의도
+- Client code를 바꾸거나, 특정 서비스 코드를 바꾸지 않고 변경을 가하고 싶은 경우.
+- Superclass 에 기능을 추가할 수는 없으나 여러개의 subclasses를 이용하고 싶을 때 사용한다.
+- adapter는 real work 는 service object에 위임하고, 그저 data format conversion, interface 통일 등만을 제공하게 된다.
+- clients 는 client interface를 통해 adapter를 사용한다.
+
+## Examples
+
+- 주식 데이터를 여러 API에서 XML 형식으로 받아와 차트로 그리고 싶은데, 차트는 JSON형식만 받는다. XML을 핸들링하는 코드를 변경하면 코드의 다른 부분에 영향을 주고, 차트 라이브러리의 소스는 바꾸는 게 불가능하다.
+
+## Intent
 
 - 클래스 인터페이스를 사용자가 기대하는 인터페이스 형태로 적응(변환)한다.
 - 서로 일치하지 않는 인터페이스를 갖는 클래스들을 함께 동작한다.
 
 > Wrapper 라고도 한다.
 
-## 동기
+## Motivation
 
 - 응용프로그램이 요청하는 인터페이스와 툴킷에 정의된 인터페이스가 일치하지 않을 때가 있음.
 - 그림 편집기의 그래픽 요소에 대한 인터페이스는 `Shape` 로 정의됨. `LineShape`, `PolygonShape` 이들의 그리기와 편집 기능은 제한적이기에 그리기 용이함.
@@ -22,7 +31,7 @@
         - 적응자 패턴의 객체 버전.
 - `TextShape` 를 적응자(adapter) 라고 한다.
 
-![imgur image](https://i.imgur.com/blJtv9W.png)
+![https://i.imgur.com/blJtv9W.png](https://i.imgur.com/blJtv9W.png)
 
 - 그림에서, `TextShape` 는 `Shape` 클래스를 상속받고 `TextView` 클래스의 인스턴스를 포함한다.
 - `BoundingBox` 는 실제 구현을 제공할 `TextView` 클래스에 정의된 `GetExtent()` 를 호출하도록 구현.
@@ -33,23 +42,23 @@
     - `CreateManipulator()` 연산은 `Manipulator` 의 서브클래스인 `TextManipulator` 의 인스턴스를 생성해 반환함.
     - `Manipulator` 는 사용자 요청에 따라 `Shape` 인스턴스를 어떻게 움직여야 하는지 알고 있는 추상클래스. 따라서 각 그래픽 요소별로 서브클래스의 정의가 필요함.
 
-## 활용성
+## Usages
 
 - 기존 클래스를 사용하고 싶은데 인터페이스 맞지 않는 경우 사용.
 - 이미 만든 것을 재사용하고자 하나, 이 재사용 가능한 라이브러리를 수정할 수 없을 경우 사용.
 - [객체 적응자(object adapter) 에만 해당] 이미 존재하는 여러 서브 클래스를 사용해야 하는데, 이 서브 클래스들의 상속을 통해 이들의 인터페이스를 다 개조하는 게 현실성이 없을 때 사용. 객체 적응자로 부모 클래스의 인터페이스를 변형하는 게 더 바람직함.
 
-## 구조
+## Structure
 
 - 클래스 적응자는 다중 상속을 활용, 한 인터페이스를 다른 인터페이스로 적응시킴.
 
-![img](https://i.imgur.com/ccneftr.png)
+![https://i.imgur.com/ccneftr.png](https://i.imgur.com/ccneftr.png)
 
 - 객체 적응자는 객체 합성을 써서 이루어짐.
 
-![img](https://i.imgur.com/J0aATNb.png)
+![https://i.imgur.com/J0aATNb.png](https://i.imgur.com/J0aATNb.png)
 
-## 참여자
+## Participant
 
 - Target
     - 사용자가 사용할 응용 분야에 종속적인 인터페이스를 정의함.
@@ -60,6 +69,7 @@
 - Adaptee
     - 인터페이스의 적응이 필요한 기존 인터페이스를 정의하는 클래스.
     - `TextView` 가 해당.
+    - `Service` 라고도 함. 3rd party 혹은 legacy code일 수 있음.
 - Adapter
     - Target 인터페이스에 Adaptee의 인터페이스를 적응시키는 클래스.
 
@@ -69,15 +79,17 @@
 - 적응자는 해당 요청을 수행하기 위해 적응대상자(adaptee)의 연산을 호출.
 - user → client → adapter → adaptee
 
-## 결과
+## Result
 
 ### 클래스 적응자
 
 - `Adapter` 는 `Adaptee` 를 `Target` 클래스로 변형하는데, 이를 위해 `Adaptee` 클래스를 상속받아야 하므로 하나의 클래스와 이 클래스의 모든 서브클래스들을 개조할 때라면 클래스 적응자 방식을 사용할 수 없음.
     - `Adapter` 는 `Adaptee` 를 상속받고 `Adaptee`의 서브클래스는 상속받지 않으므로 `Adaptee`의 서브클래스에 정의된 기능들을 사용할 수 없음.
 - `Adapter` 는 `Adaptee` 를 상속하므로 `Adaptee` 에 정의된 행동을 재정의할 수도 있음.
+    - Wrapping이 필요없고, Adaptation은 오버라이드한 메서드에서 일어나게 된다.
 - 한 개의 객체(Adapter)만 사용하며 `Adaptee`로 가기 위한 추가적인 포인터 간접화는 필요하지 않음.
     - 객체 적응자처럼 내부에 포인터나 레퍼런스 변수를 두지 않는 것을 말하는 듯 하다.
+- compile time에 이루어진다.
 
 ### 객체 적응자
 
@@ -85,6 +97,7 @@
     - `Adaptee`의 인스턴스를 관리할 수도, `Adaptee` 를 상속받는 다른 서브클래스들의 인스턴스로 관리할 수 있음.
 - `Adaptee` 클래스 행동을 재정의하기가 어려움.
     - 하려면 `Adaptee` 클래스를 상속받은 새로운 서브클래스를 만들고 `Adapter` 에서 그 클래스를 참조하도록 해야함.
+- run time에 이루어진다.
 
 ### 고려해야 할 추가 사항들
 
@@ -117,7 +130,7 @@
         - 서로 처리를 전달하기 위해 `ConstraintStateVariable` 양방향 적응자를 두어 두 인터페이스에 대한 적응을 맡음.
             - 서로 다른 두 인터페이스간 데이터 변환을 맡을 듯.
 
-## 구현
+## Implementation
 
 ### 1. 클래스 적응자를 구현
 
@@ -141,7 +154,7 @@
 - `BuildTree()` 를 수행하면 `FileSystemEntity`로 접근하여 자식 노드를 얻어 그래픽 노드 처리를 하게 됨.
 - 다른 서브클래스를 가지면 다른 개조 결과를 얻게됨.
 
-![img](https://i.imgur.com/ukyzE8W.png)
+![https://i.imgur.com/ukyzE8W.png](https://i.imgur.com/ukyzE8W.png)
 
 **(b) 위임 객체를 사용**
 
@@ -156,7 +169,7 @@
     - `TreeDisplay` 를 `delegate`를 사용하도록 리팩토링할 수 있을 때 가능한 방법인 듯 하다.
     - 또한 `TreeAccessorDelegate` 를 명시적으로 상속받아 정의할 수 있을 때 가능.
 
-![img](https://i.imgur.com/1yeCGDP.png)
+![https://i.imgur.com/1yeCGDP.png](https://i.imgur.com/1yeCGDP.png)
 
 **(c) 매개변수화된 적응자를 사용**
 
@@ -173,3 +186,34 @@ directoryDisplay :=
 		createGraphicNodeBlock:
 			[:node | node createGraphicNode]
 ```
+
+### pros and cons
+
+**pros**
+
+- Single Responsibility Priciple - every module or class should have responsibility over a single part of the functionality. that functionality should be entirely encapsulated by the class, module, or function.
+    - 인터페이스나 데이터 변환 코드를 비즈니스 로직에서 분리할 수 있다.
+- Open/Closed Principle - software entity의 source code를 변경하지 않고 extend할 수 있어야 한다.
+    - client code를 변경하지 않고 새로운 adapter를 만들 수 있다.
+    - polymorphism을 통해 다른 Adapter로 바꿀 수 있다.
+
+**cons**
+
+- service class를 바꿔서 클라이언트 코드에 맞추는 게 더 간단할 수도 있다.
+
+### relations with other patterns
+
+- Adapter는 현 객체의 인터페이스를 바꾼다. 하지만 Decorator는 객체의 인터페이스를 변경하지 않고 강화(기능 추가)한다. 따라서 Decorator는 재귀 포함(recursive composition)이 가능하지만 Adapter는 불가능하다.
+- Adapter는 다른 인터페이스를 만든다. Proxy는 같은 인터페이스를 제공한다. Decorator는 강화된 인터페이스를 제공한다.
+- Facade는 존재하는 객체의 새로운 인터페이스를 정의한다. Adapter는 존재하는 인터페이스를 사용 가능하도록 만든다. Adapter는 하나의 객체를 감싸지만, Facade는 전체 객체의 하위 시스템을 목표로 한다.
+- Bridge, State, Strategy, Adapter는 모두 포함을 활용한다. 이는 특정 작업을 다른 객체에 위임하는 것을 의미한다.
+
+## 해결하고 싶었던 의문점들
+
+- 내부에 존재하는 라이브러리의 인터페이스를 위한 option, configuration object를 그대로 노출하는 게 옳을까?
+
+## ref
+
+- [https://refactoring.guru/design-patterns/adapter](https://refactoring.guru/design-patterns/adapter)
+- [https://www.dofactory.com/javascript/adapter-design-pattern](https://www.dofactory.com/javascript/adapter-design-pattern)
+- [https://medium.com/better-programming/design-patterns-adapter-efb73c5090e6](https://medium.com/better-programming/design-patterns-adapter-efb73c5090e6)
