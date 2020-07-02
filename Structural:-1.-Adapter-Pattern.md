@@ -212,6 +212,10 @@ directoryDisplay :=
 
 - 내부에 존재하는 라이브러리의 인터페이스를 위한 option, configuration object를 그대로 노출하는 게 옳을까?
 
+## Offline notes
+- Pluggable adapter. Does the word "pluggable" have a special meaning? Is this different from general adapters?
+- How to read SmallTalk code - where are the parameters?
+
 ## ref
 
 - [https://refactoring.guru/design-patterns/adapter](https://refactoring.guru/design-patterns/adapter)
