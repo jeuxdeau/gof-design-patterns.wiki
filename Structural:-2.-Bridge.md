@@ -53,10 +53,10 @@
 4. `인터페이스` 도 확장을 통해 다양한 제어 로직을 제공할 수 있다
 5. 클라이언트는 `인터페이스` 와 통신한다. 실제로 `인터페이스` 가 어떤 `구현` 의 구현체로 요청을 전달할지는 클라이언트에 달려있다
 
-[image:6244CED8-ABBE-48EA-81DC-B8F70D06FFED-8701-0002EA2F52AD96EF/4278A35D-25A8-4F26-86CA-874539B70331.png]
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Factory%20Method/bridge_badcase.png)
 
 
-[image:881AEF80-E6CF-4E52-B586-5B69C72B6268-8701-0002EA35656AC178/DADE8028-4830-403D-949C-E0F44B1DE321.png]
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Factory%20Method/bridge_usecase.png)
 
 
 ## 활용
@@ -95,5 +95,3 @@
 
 ## 관련 패턴
 * 인터페이스를 제공하는 클래스와 내부에 구체 로직을 가지는 클래스는 숨겨져 있는 형태가 Adapter 패턴과 비슷해 보이지만, Bridge 는 관심사가 다른 영역들에 대한 클래스의 계층 분리라는 점에서 목적이 서로 다르다
-
-#study/designPattern
