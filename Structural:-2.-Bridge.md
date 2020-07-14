@@ -53,10 +53,10 @@
 4. `인터페이스` 도 확장을 통해 다양한 제어 로직을 제공할 수 있다
 5. 클라이언트는 `인터페이스` 와 통신한다. 실제로 `인터페이스` 가 어떤 `구현` 의 구현체로 요청을 전달할지는 클라이언트에 달려있다
 
-![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Factory%20Method/bridge_bad_usecase.png)
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Bridge/bridge_bad_usecase.png)
 
 
-![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Factory%20Method/bridge_usecase.png)
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Bridge/bridge_usecase.png)
 
 
 ## 활용
