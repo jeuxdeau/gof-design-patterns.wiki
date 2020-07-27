@@ -12,6 +12,8 @@
 - [without decorator (using inheritance)](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Decorator/picture_inheritance.cc)
 - [with decorator](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Decorator/picture_decorator.cc)
 
+Q. 만약 클라이언트 코드에서, "날짜가 찍힌 그림"을 만들고 싶어한다면 어떻게 해야 할까?
+
 ## 목표
 1. 객체에 동적으로 기능을 추가한다.
 2. 서브클래스를 생성하는 것보다 융통성 있게 기능을 추가한다.
