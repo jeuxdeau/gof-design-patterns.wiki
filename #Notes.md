@@ -5,16 +5,18 @@
 1. 우빈
 
 ## upcoming sessions
-1. 7/27 우빈
-1. 8/3 일식
-1. 8/10 자훈
-1. 7/17 우빈
-1. 7/24 명근
+1. 8/10 일식
+1. 8/17 우빈
+1. 8/24 명근
 
 ## notes
+
+[Google Calendar](https://calendar.google.com/calendar/b/2?cid=OXFwZnBxdWQ5N2hudjMxNGRsYzkzaXY4cjBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
 - Jul. 13: `src`에 뭐 넣을 땐 `src/Pattern Name`
 - Jul. 20: 집들이, 명근 턴(우빈과 바꿈) => ~데코레이터랑 파사드 중에서 하고 싶은 거~ ㅈㅅ 복합체 빼먹트림
 - Jul. 21-27: 우빈 서버 당번
-- Jul. 29-04: 명근 여름방학 불참
+- Jul. 29-Aug. 04: 명근 여름방학 불참
 - Jul. 27: 우빈 턴(명근과 바꿈)
+- Aug. 10, 17: 턴 이상함 (ㅎㅎ) => 24일 있는 주부터 정상
+- Aug. 20: 역삼역
