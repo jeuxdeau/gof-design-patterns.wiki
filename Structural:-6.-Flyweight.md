@@ -27,7 +27,7 @@
 - 공유된 하나의 플라이급 객체를 두고 문서의 다른 문맥마다 나타나게 한다.
 - 각 글자를 인스턴스로 갖기 보다는, 문서에 글자들이 나타날 때 플라이급 객체의 공유 풀에 존재하는 인스턴스에 대한 참조자를 갖도록 관리한다.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d81c0bc6-ccdb-400d-ae09-c8725fa01353/Screen_Shot_2020-08-10_at_2.20.39_PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d81c0bc6-ccdb-400d-ae09-c8725fa01353/Screen_Shot_2020-08-10_at_2.20.39_PM.png)
+![https://imgur.com/bftPeQC](https://imgur.com/bftPeQC)
 
 - 부가적 상태에 따라 달라지는 연산이 있다면 해당 상태를 매개변수(Context)로 전달받는다.
 - 예를 들어 "a" 를 표현한다면, 해당 글자 코드를 플라이급 객체에 저장할 수 있지만, 위치나 폰트는 저장하지 않고, 사용자가 상황에 따라 정보를 전달한다.
@@ -43,7 +43,7 @@
 
 ## Structure
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/aae1eead-9b6b-472d-bac6-1dbc3f7ae039/Screen_Shot_2020-08-10_at_2.24.38_PM.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/aae1eead-9b6b-472d-bac6-1dbc3f7ae039/Screen_Shot_2020-08-10_at_2.24.38_PM.png)
+![https://imgur.com/k5RspWA](https://imgur.com/k5RspWA)
 
 - **Flyweight**
     - Flyweight가 받아들일 수 있고 부가적 상태에서 동작해야 하는 인터페이스 선언.
