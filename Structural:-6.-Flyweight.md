@@ -1,3 +1,7 @@
+## Examples
+
+- [Flyweight pattern refactoring guru example](https://github.com/digression99/gof-design-patterns/blob/master/flyweight/example-1.ts)
+
 ## Intent
 
 - 공유를 통해 많은 수의 소립 객체(?)들을 효과적으로 지원
