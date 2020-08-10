@@ -43,7 +43,7 @@
 
 ## Structure
 
-![Imgur](https://imgur.com/k5RspWA)
+![Imgur](https://i.imgur.com/k5RspWA.png)
 
 - **Flyweight**
     - Flyweight가 받아들일 수 있고 부가적 상태에서 동작해야 하는 인터페이스 선언.
