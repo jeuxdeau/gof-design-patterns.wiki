@@ -5,14 +5,13 @@
 
 문서에서 실제 이미지 객체 대신 대역을 맡을 **프록시 객체**를 사용할 수 있다. 프록시 객체는 이미지처럼 동작하고(즉, 이미지와 같은 인터페이스를 가진다.) 실제 이미지 객체가 필요할 때는 이미지 인스턴스를 만든다.
 
-코드
-
+[Virtual Proxy (code)](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Proxy/virtual_proxy.cc)
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Proxy/client-imageproxy.png?raw=true)
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Proxy/structure-imageproxy.png?raw=true)
 > C++에서는 `operator->`를 오버로드해서 구현할 수 있다. (책의 구현 파트 참고)
 
-[클래스 다이어그램]
-
 ## 구조
-[그림]
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Proxy/structure-general.png)
 ### Proxy (ImageProxy)
 1. 실제로 참조할 대상인 `Subject`에 대한 참조자를 관리한다.
 2. `Subject`와 동일한 인터페이스를 제공하여 `Subject`를 대체한다.
