@@ -19,7 +19,7 @@ Welcome to the gof-design-patterns wiki-book! This wiki was actively built and m
 * [장식자 (Decorator)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Structural:-4.-Decorator)
 * [퍼사드 (Facade)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Structural:-5.-Facade)
 * [플라이급 (Flyweight)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Structural:-6.-Flyweight)
-* 프록시 (Proxy)
+* [프록시 (Proxy)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Structural:-7.-Proxy)
 
 ## 행동 패턴
 * 책임 연쇄 (Chain of Responsibility)
