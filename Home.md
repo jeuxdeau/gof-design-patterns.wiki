@@ -22,7 +22,7 @@ Welcome to the gof-design-patterns wiki-book! This wiki was actively built and m
 * [프록시 (Proxy)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Structural:-7.-Proxy)
 
 ## 행동 패턴
-* 책임 연쇄 (Chain of Responsibility)
+* [책임 연쇄 (Chain of Responsibility)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Behavioral:-1.-Chain-of-Responsibility)
 * 명령 (Command)
 * 해석자 (Interpreter)
 * 반복자 (Iterator)
