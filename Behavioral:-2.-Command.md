@@ -1,3 +1,7 @@
+## Code example
+
+[example 1](https://github.com/digression99/gof-design-patterns/blob/master/command/example-1.ts)
+
 ## intent
 
 - request를 stand-alone object로 바꾸는 행동 패턴.
