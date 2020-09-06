@@ -41,6 +41,8 @@
 - 유저와의 interaction이 있을 때, 특정 command가 실행되게 한다.
 - 결국 command는 GUI와 business layer의 coupling을 줄이는 middle layer가 된다.
 
+![structure](https://imgur.com/ZbWGFoN)
+
 ## Structure
 
 **Sender(invoker)**
