@@ -1,5 +1,3 @@
-## Code example
-
 [example 1](https://github.com/digression99/gof-design-patterns/blob/master/command/example-1.ts)
 
 ## intent
@@ -78,6 +76,10 @@
 - concrete command object를 만드는 역할을 수행한다.
 - request parameter와 receiver instance를 command constructor에 전달한다.
 
+---
+
+- 커맨드 자체를 캐시할 수도 있다.
+
 ## **Pseudocode**
 
 - editor의 state를 바꾸는 command는 editor state의 backup copy를 만든다.
@@ -122,6 +124,10 @@
     - receiver를 만든다.
     - command를 만들어 receiver와 연동한다.
     - sender를 만들어 특정 command와 연동한다.
+
+---
+
+- receiver에 전달하지 않고, 그냥 커맨드가 요청을 처리할 수도 있다.
 
 ## Pros and cons
 
@@ -168,6 +174,11 @@
 
 - visitor를 command의 강력한 버전으로 볼 수 있다.
 - 서로 다른 다양한 객체에 대해 operation을 실행하게 된다.
+
+## Ideas
+
+- `execute()` 는 인자가 없긴 하지만, application을 직접 변경한다는 점에서 side effect가 있다고 할 수 있다.
+- `MacroCommand` 는 다른 커맨드를 실행시켜주는 커맨드.
 
 ## ref
 
