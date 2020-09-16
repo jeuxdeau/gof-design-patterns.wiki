@@ -37,7 +37,7 @@
 	* 표현식 종류에 따라 해당 표현식이 가지고 있는 표현 기호들에 대응하는 인스턴스 변수를 가지고 있어야 함
 		* 즉, 필드에 다른 NonterminalExpression 을 가질 수 있음 (sub expression)
 * Context
-	* 인터프리터의 정보 관리
+	* 인터프리터의 상태 정보를 관리
 * Client
 	* 추상 구문 트리
 	* NonterminalExpression 과 TerminalExpression 클래스의 인스턴스로 구성
