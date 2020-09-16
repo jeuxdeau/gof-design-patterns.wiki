@@ -24,7 +24,7 @@ Welcome to the gof-design-patterns wiki-book! This wiki was actively built and m
 ## 행동 패턴
 * [책임 연쇄 (Chain of Responsibility)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Behavioral:-1.-Chain-of-Responsibility)
 * 명령 (Command)
-* 해석자 (Interpreter)
+* [해석자 (Interpreter)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Behavioral-:-3.-Interpreter)
 * 반복자 (Iterator)
 * 중개자 (Mediator)
 * 메멘토 (Memento)
