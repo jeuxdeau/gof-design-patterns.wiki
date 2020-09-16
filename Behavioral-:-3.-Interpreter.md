@@ -38,7 +38,7 @@
 	* 표현식 종류에 따라 해당 표현식이 가지고 있는 표현 기호들에 대응하는 인스턴스 변수를 가지고 있어야 함
 		* 즉, 필드에 다른 NonterminalExpression 을 가질 수 있음 (sub expression)
 * Context
-	* 해석하려는 표현식
+	* 해석하려는 표현식 or 해석에 필요한 정보들을 가지며 관리하는 객체
 * Client
 	* 추상 구문 트리
 	* NonterminalExpression 과 TerminalExpression 클래스의 인스턴스로 구성
@@ -46,7 +46,7 @@
 
 ### 동작
 * NonterminalExpression 과 TerminalExpression 인스턴스로 구성된 추상 구문 트리 생성
-* `interpret()` 을 호출하여 해석을 시작하는데, 이 때 context 도 초기화되며 해석에 필요한 상태 정보들을 관리한다
+* `interpret()` 을 호출하여 해석을 시작하는데, 이 때 초기화된 context 는 해석에 필요한 정보들을 가지게 된다
 * Expression 인스턴스들은 재귀적으로 `interpret()` 을 호출해가며 처리
 	* 처리 과정에서 발생하거나 필요로 하는 상태는 context 로 처리
 
