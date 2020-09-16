@@ -26,6 +26,7 @@
 	* 애초에 파스 트리를 직접 해석하는게 그렇게 효율적인 방법이 아님
 
 ### 구조
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Interpreter/interpreter003)
 * AbstractExpression
 	* abstract  `interpret()`  정의
 * TerminalExpression
@@ -69,4 +70,15 @@
 	* 표현식을 구현하는 클래스에서 꼭 직접 구현하지 않고 **방문자 패턴**을 사용해 위임하는 방법도 있음 
 		* 추가하려는 연산이 많아지는 경우 모든 클래스에서 불필요하게 각각의 연산들을 다 구현해야 할 필요가 발생할 수 있다
 * 플라이급 패턴을 사용해 Terminal 기호를 공유
-#study/designPattern
+
+## 예시
+```
+expression ::= literal | alternation | sequence | repetation | '(' expression ')'
+alternation ::= expression '|' expression
+sequence ::= expression '&' expression
+repetition ::= expression '*'
+literal ::= 'a' | 'b' | 'c' | ... { 'a' | 'b' | 'c' ... } *
+```
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Interpreter/interpreter001)
+
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Interpreter/interpreter002)
