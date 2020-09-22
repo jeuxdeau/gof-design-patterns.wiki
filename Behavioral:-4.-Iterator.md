@@ -17,7 +17,7 @@
 
 ## 구조
 [코드 같이 읽기](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Iterator/Iterator.cc)
-(그림)
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Iterator/listiterator.png?raw=true)
 - `List`
 - `CurrentItem()`: 현재 (접근하고 있는) 원소
 - `First()`: 현재 원소를 리스트의 첫 번째 원소로 초기화함
@@ -28,19 +28,18 @@
 
 ### Polymorphic Iteration
 `ListIterator`를 사용하려면 순회하려는 클래스가 `List`여야만 한다. `ListIterator`는 `List`에 종속적이기 때문이다.  
-`List` 구조를 변경하더라도, 또는 다른 클래스를 사용해도 Iterator를 사용할 수 있게 만드려면 `AbstractList`와 `Iterator`라는 공통 인터페이스 클래스 만든다.  
+`List` 구조를 변경하더라도, 또는 다른 클래스를 사용해도 Iterator를 사용할 수 있게 만드려면 `AbstractList`와 `Iterator`라는 공통 인터페이스 클래스를 만든다.  
 사용자는 추상 클래스들만 접근하기 때문에, 구체적 리스트/반복자 구현에 종속적이지 않고 런타임에 구현을 변경할 수도 있다.
 
-(그림)
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Iterator/structure.png?raw=true)
 
 [팩토리 메서드](https://github.com/jeuxdeau/gof-design-patterns/wiki/Creational:-3.-Factory-Method)인 `CreateIterator()` 연산을 이용해서 이터레이터 객체를 얻을 수 있다.
 
 ### 참여자
-(그림)
 - `Iterator`: (추상 클래스) 반복자 인터페이스
 - `ConcreteIterator`: `Iterator` 구현
 - `Aggregate`: (추상 클래스) 집합 인터페이스 제공
-- `ConcreteAggregate: 집합 구현. `CreateIterator()`에서 `ConcreteIterator` 반환
+- `ConcreteAggregate`: 집합 구현. `CreateIterator()`에서 `ConcreteIterator` 반환
 
 ## 결과
 1. 집합을 순회하는 다양한 방법을 제공한다.
