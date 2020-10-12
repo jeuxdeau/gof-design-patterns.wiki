@@ -27,7 +27,7 @@ Welcome to the gof-design-patterns wiki-book! This wiki was actively built and m
 * [해석자 (Interpreter)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Behavioral:-3.-Interpreter)
 * [반복자 (Iterator)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Behavioral:-4.-Iterator)
 * [중재자 (Mediator)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Behavioral:-5.-Mediator)
-* 메멘토 (Memento)
+* [메멘토 (Memento)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Behavioral:-6.-Memento)
 * 감시자 (Observer)
 * 상태 (State)
 * 전략 (Strategy)
