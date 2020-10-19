@@ -34,7 +34,7 @@
 	* `Publisher` 의 상태를 전달받는 메서드
 		* `update(c: context)`
 
-[image:C7C5761B-4F72-4A2F-949E-86026119D5B4-525-0000240CBCCE6A1C/8D940525-BCDF-47F9-85E8-8EFED23B43E1.png]
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/observer/observer1.png)
 
 1. `Publisher` 의 상태가 변화한다
 	1. `mainBusinessLogic` 에 의해 `Publisher` 의 상태 변경
@@ -63,7 +63,7 @@
 		* Concrete 구현체들은 서로에 대해 아무런 의존 관계가 존재하지 않게 됨
 
 ## 예제
-[image:B847AE27-EAC9-4877-A8AD-6C1344EF8AFD-525-00002656AA78B31F/5F181C60-BFB7-4728-83F8-FE353406CBCA.png]
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/observer/observer2.png)
 
 ```java
 // this interface can be optional in this example
