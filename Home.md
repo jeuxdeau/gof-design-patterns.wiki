@@ -31,7 +31,7 @@ Welcome to the gof-design-patterns wiki-book! This wiki was actively built and m
 * [감시자 (Observer)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Behavioral:-7.-Observer)
 * [상태 (State)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Behavioral:-8.-State)
 * [전략 (Strategy)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Behavioral:-9.-Strategy)
-* 템플릿 메서드 (Template Method)
+* [템플릿 메서드 (Template Method)](https://github.com/jeuxdeau/gof-design-patterns/wiki/Behavioral:-10.-Template-Method)
 * 방문자 (Visitor)
 
 # References
