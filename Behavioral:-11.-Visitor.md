@@ -103,7 +103,7 @@ class App() is
         Exporter exporter = new Exporter()
         exporter.export(shape);
 
-app.export(new Circle());
+app.export((Shape)new Circle());
 // Unfortunatelly, this will output "Exporting shape".
 ```
 
