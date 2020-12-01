@@ -15,6 +15,8 @@
 	* 또한 해당 클래스들은 geographic 정보를 다루는데 뜬금없이 XML exporting 인터페이스가 추가되는 것도 적절하지 않다고 한다
 	* 게다가 XML format 외의 다른 format 으로의 exporting 을 지원해야 할 가능도 존재하는데 이럴때마다 클래스의 구조를 바꿀 것인지도 물어본다
 
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Visitor/visitor_1.png)
+
 ## 해결방안_part.1
 * Visitor 패턴은  여러 클래스들에 새로운 동작을 추가하고 싶을때, 해당 동작들을 클래스에 직접 추가하지 않고  `visitor` 라고 부르는 클래스에 위치시키는 방법이다
 * 대상 클래스는 추가한 동작을 수행하기 위해  `visitor` 의 메서드를 호출하면서 자기 자신을 파라미터로 넘긴다
@@ -157,6 +159,8 @@ class Application is
 * 기존 Node 계층구조를 바꾸지 않고 `export` 를 수행할 수 있다
 * XML 이 아닌 다른 format 의 exporter 도 현재 구조로 대응 가능하다
 
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Visitor/visitor_2.png)
+
 ## 구조
 * Interface
 	* Visitor
@@ -175,6 +179,8 @@ class Application is
 	* Element 의 구체 타입을 알지 못해도 됨
 		* 보통 element collection 형태로 자주 다루는 경우가 많다고 함
 		* 통신에 있어 인터페이스에만 의존
+
+![](https://github.com/jeuxdeau/gof-design-patterns/blob/master/src/Visitor/visitor_3.png)
 
 ## 용례
 * 이미 복잡한 구조를 가진 시스템의 각 구성 요소에 특정한 연산이나 행동을 추가하고 싶을 때
